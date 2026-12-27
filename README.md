@@ -10,7 +10,7 @@ Plataforma que compara a previsão de 7 dias do ponto exato da lavoura com os li
 
 **Tecnologias:** React, TypeScript, TanStack Query, Leaflet, Java e Spring Boot
 
-<a href="https://sentinela-sepia.vercel.app"><img src="./assets/ver-site.webp" height="42" alt="Ver o site" /></a> <a href="https://github.com/odrgues/sentinela"><img src="./assets/ver-codigo.webp" height="42" alt="Ver o código" /></a>
+<a href="https://sentinela-sepia.vercel.app/demonstracao"><img src="./assets/ver-site.webp" height="42" alt="Ver o site" /></a> <a href="https://github.com/odrgues/sentinela"><img src="./assets/ver-codigo.webp" height="42" alt="Ver o código" /></a>
 
 <a href="https://github.com/odrgues/Uniube-Coders"><img src="./assets/uniube-coders.webp" width="100%" alt="Uniube Coders: página inicial do site" /></a>
 
