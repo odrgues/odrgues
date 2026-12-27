@@ -1,24 +1,30 @@
-<h1 align="center">Hello :)</h1>
+<img src="./assets/banner.webp" width="100%" alt="Jessica Rodrigues, desenvolvedora front-end" />
 
-<br/>
+Desenvolvo interfaces em React e TypeScript, do layout à implementação, com atenção à responsividade e à experiência de uso.
 
-<div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
-</div>
+## Projetos
 
-<br><br/>
+<a href="https://github.com/odrgues/sentinela"><img src="./assets/sentinela.webp" width="100%" alt="Sentinela: painel com mapa de satélite e as lavouras por nível de aviso" /></a>
 
-<div align="center">
-  <img src="./assets/hello-kitty.gif" height="80" alt="Hello Kitty" />
-</div>
+Plataforma que compara a previsão de 7 dias do ponto exato da lavoura com os limites de cada cultura e avisa o produtor sobre o risco, o motivo e o que fazer. Os avisos críticos também chegam pelo WhatsApp. Projeto acadêmico desenvolvido em dupla com Larissa Miuki.
 
-<br><br/>
+**Tecnologias:** React, TypeScript, TanStack Query, Leaflet, Java e Spring Boot<br>
+[Ver o site](https://sentinela-sepia.vercel.app) · [Ver o código](https://github.com/odrgues/sentinela)
 
-<hr/>
+<a href="https://github.com/odrgues/Uniube-Coders"><img src="./assets/uniube-coders.webp" width="100%" alt="Uniube Coders: página inicial do site" /></a>
 
-<div align="center">
-  <h3>Social Media:</h3>
-  <a href="https://www.linkedin.com/in/jessica-rodrigues-18aaa8266/">
-    <img height="60em" src="https://github.com/edent/SuperTinyIcons/blob/master/images/svg/linkedin.svg?raw=true" alt="LinkedIn" />
-  </a>
-</div>
+Site do projeto de extensão da Universidade de Uberaba que aproxima a universidade e a educação básica por meio do ensino de programação. Reúne a apresentação do projeto e uma página de inscrição com validação de formulário.
+
+**Tecnologias:** React, JavaScript e styled-components<br>
+[Ver o site](https://uniube-coders.vercel.app) · [Ver o código](https://github.com/odrgues/Uniube-Coders)
+
+<a href="https://github.com/odrgues/PinPoint"><img src="./assets/pinpoint.webp" width="100%" alt="PinPoint: mapa com locais marcados" /></a>
+
+Aplicação de mapas para buscar endereços e estabelecimentos, consultar os detalhes de cada ponto e salvar os favoritos, que ficam guardados no navegador. A interface tem comportamento próprio para celular.
+
+**Tecnologias:** React, JavaScript, Zustand, React Query, Tailwind CSS e Google Maps API<br>
+[Ver o site](https://pin-point-pi.vercel.app) · [Ver o código](https://github.com/odrgues/PinPoint)
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/odrgues/)
