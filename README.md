@@ -22,9 +22,9 @@ Site do projeto de extensão da Universidade de Uberaba que aproxima a universid
 
 <a href="https://github.com/odrgues/PinPoint"><img src="./assets/pinpoint.webp" width="100%" alt="PinPoint: mapa com locais marcados" /></a>
 
-Aplicação de mapas para buscar endereços e estabelecimentos, consultar os detalhes de cada ponto e salvar os favoritos, que ficam guardados no navegador. A interface tem comportamento próprio para celular.
+Aplicação de mapas para buscar lugares, descobrir o endereço de qualquer ponto e salvar os favoritos, que ficam guardados no navegador. A interface tem comportamento próprio para celular.
 
-**Tecnologias:** React, JavaScript, Zustand, React Query, Tailwind CSS e Google Maps API
+**Tecnologias:** React, JavaScript, Zustand, React Query, Tailwind CSS e Leaflet (OpenStreetMap)
 
 <a href="https://pin-point-pi.vercel.app"><img src="./assets/ver-site.webp" height="42" alt="Ver o site" /></a> <a href="https://github.com/odrgues/PinPoint"><img src="./assets/ver-codigo.webp" height="42" alt="Ver o código" /></a>
 
