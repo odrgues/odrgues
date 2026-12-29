@@ -30,4 +30,4 @@ Aplicação de mapas para buscar lugares, descobrir o endereço de qualquer pont
 
 ## Contato
 
-<a href="https://www.linkedin.com/in/odrgues/"><img src="./assets/linkedin.webp" height="42" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/odrgues/"><img src="./assets/linkedin.webp" height="42" alt="LinkedIn" /></a> <a href="https://github.com/odrgues/odrgues/blob/main/Curriculo-Jessica-Rodrigues.pdf"><img src="./assets/curriculo.webp" height="42" alt="Currículo em PDF" /></a>
